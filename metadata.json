@@ -1,0 +1,6 @@
+{
+  "name": "SlideBind — Merge PowerPoint Decks in Order",
+  "description": "Combine multiple PowerPoint (.pptx) presentations in exact uploaded order directly in your browser while preserving themes, layouts, media, and speaker notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
